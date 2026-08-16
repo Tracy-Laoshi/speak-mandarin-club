@@ -17,11 +17,29 @@ document.addEventListener('DOMContentLoaded',()=>{
     carousel.addEventListener('touchend',e=>{if(startX===null)return;const dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>45)show(index+(dx<0?1:-1));startX=null;},{passive:true});
     show(0);
   });
+  });
 
-  document.querySelectorAll('a[data-mailto]').forEach(link=>{
-    link.addEventListener('click',e=>{
-      e.preventDefault();
-      window.location.href=link.getAttribute('href');
+
+  document.querySelectorAll('.copy-email-btn').forEach(button=>{
+    button.addEventListener('click',async()=>{
+      const email=button.dataset.email;
+      const status=button.closest('.enquiry-card')?.querySelector('.copy-email-status');
+      try{
+        await navigator.clipboard.writeText(email);
+        if(status) status.textContent=button.dataset.copiedLabel || 'Email address copied';
+      }catch(err){
+        // Fallback for browsers where Clipboard API is unavailable.
+        const temp=document.createElement('textarea');
+        temp.value=email;
+        temp.setAttribute('readonly','');
+        temp.style.position='fixed';
+        temp.style.opacity='0';
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        temp.remove();
+        if(status) status.textContent=button.dataset.copiedLabel || 'Email address copied';
+      }
     });
   });
 
