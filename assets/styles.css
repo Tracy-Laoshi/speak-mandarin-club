@@ -639,3 +639,21 @@ html[lang="zh-Hant"] .credential-list strong{
   font-size:.86rem;
   color:var(--dark-green) !important;
 }
+
+
+/* ================= v18 visible contact email ================= */
+.visible-contact-email{
+  margin:0;
+  font-size:1.05rem;
+  font-weight:600;
+  letter-spacing:.01em;
+}
+.visible-contact-email a{
+  color:var(--dark-green);
+  text-decoration:none;
+  border-bottom:1px solid var(--sage-light);
+  padding-bottom:2px;
+}
+.visible-contact-email a:hover{
+  color:var(--sage);
+}
