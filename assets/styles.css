@@ -626,3 +626,16 @@ html[lang="zh-Hant"] .credential-list strong{
     line-height:1.45;
   }
 }
+
+
+/* ================= v13 email contact reliability ================= */
+.copy-email-btn{
+  font-family:inherit;
+  cursor:pointer;
+}
+.copy-email-status{
+  min-height:1.35em;
+  margin:12px 0 0 !important;
+  font-size:.86rem;
+  color:var(--dark-green) !important;
+}
