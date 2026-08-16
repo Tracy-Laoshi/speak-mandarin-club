@@ -657,3 +657,75 @@ html[lang="zh-Hant"] .credential-list strong{
 .visible-contact-email a:hover{
   color:var(--sage);
 }
+
+
+/* ================= v19 mobile polish ================= */
+@media(max-width:620px){
+
+  html{
+    font-size:17px;
+  }
+
+  .profile-copy,
+  .principle-card p,
+  .learning-caption p,
+  .discount-card p,
+  .discount-card li,
+  .flow-card p,
+  .faq-answer,
+  .course-card p,
+  .registration-open-card,
+  .course-info,
+  .page-hero>p:last-child,
+  .section-intro,
+  .enquiry-card p,
+  .table-note{
+    font-size:1rem;
+    line-height:1.75;
+  }
+
+  .discount-card h3,
+  .flow-card h3,
+  .faq-list summary,
+  .profile-copy h3,
+  .principle-card h3,
+  .learning-caption h3{
+    font-size:1.12rem;
+  }
+
+  .profile-slide{
+    display:flex;
+    flex-direction:column;
+  }
+
+  .profile-slide .profile-photo{
+    order:1;
+    width:100%;
+  }
+
+  .profile-carousel .carousel-controls{
+    order:2;
+    margin-top:14px;
+    margin-bottom:14px;
+  }
+
+  .profile-slide .profile-copy{
+    order:3;
+    width:100%;
+  }
+
+  .discount-badge{
+    width:58px;
+    height:58px;
+    min-width:58px;
+    min-height:58px;
+    aspect-ratio:1 / 1;
+    flex:0 0 58px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:0;
+    line-height:1;
+  }
+}
